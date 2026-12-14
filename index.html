@@ -3,185 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>L'actu du jour</title>
-<meta name="claude:search" content="Page d'actualité du lundi 14 décembre 2026 : les sujets du jour en Suisse et dans le monde, avec les tendances de recherche Google en Suisse. Style tableau d'affichage suisse, noir, blanc et rouge, avec une une, des rubriques Suisse, Monde, Tech et Sport, et des liens vers les sources. Une sorte de revue de presse ou de page d'accueil d'un quotidien.">
-<style>
-/* Police hébergée sur le site (pas de transfert d'IP vers Google) */
-@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-/* Jetons de couleur, clair et sombre */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0e0e0e,#f2f2f2);--red:#e4002b;--grey:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#0e0e0e,#f2f2f2);--soft:light-dark(#f1f1f1,#1c1c1c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<title>L&#x27;actu du jour</title>
+<meta name="description" content="L&#x27;actu du lundi 14 décembre 2026 : explosion meurtrière en Serbie, hausse des prix des transports publics suisses, séisme en Chine, G20 à Miami, panne de WhatsApp et victoire de la Suisse en hockey.">
+<meta property="og:title" content="L&#x27;actu du jour">
+<meta property="og:description" content="L&#x27;actu du lundi 14 décembre 2026 : explosion meurtrière en Serbie, hausse des prix des transports publics suisses, séisme en Chine, G20 à Miami, panne de WhatsApp et victoire de la Suisse en hockey.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://lactudujour.ch/">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-<style>
-/* En-tête et navigation */
-header{border-bottom:6px solid var(--line)}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-top:18px}
-.brand{font-stretch:125%;font-weight:900;font-size:clamp(28px,5vw,44px);letter-spacing:-.01em}
-.brand b{color:var(--red)}
-.date{color:var(--grey);font-size:15px}
-nav{display:flex;gap:22px;padding:12px 0 14px;font-weight:700}
-nav a{text-decoration:none;padding:10px 0;white-space:nowrap}
-nav a:hover,nav a:focus-visible{color:var(--red)}
-@media(min-width:900px){header{position:sticky;top:0;background:var(--bg);z-index:5}}
-</style>
 <header>
  <div class="wrap">
   <div class="top">
-   <div class="brand">L'actu <b>du jour</b></div>
-   <div class="date">Lundi 14 décembre 2026 · mis à jour à 12 h 50</div>
+   <a class="brand" href="index.html">L'actu <b>du jour</b></a>
+   <div class="date">Lundi 14 décembre 2026 · mis à jour à 14 h 30</div>
   </div>
   <nav class="scroll">
-   <a href="#une">À la une</a><a href="#suisse">Suisse</a><a href="#monde">Monde</a><a href="#tech">Tech &amp; éco</a><a href="#sport">Sport</a><a href="#tendances">Tendances</a>
+   <a href="index.html#une">À la une</a><a href="index.html#suisse">Suisse</a><a href="index.html#monde">Monde</a><a href="index.html#eco">Tech &amp; éco</a><a href="index.html#sport">Sport</a><a href="index.html#tendances">Tendances</a><a href="archives.html">Archives</a>
   </nav>
  </div>
 </header>
-
-<style>
-/* Une : grand sujet + chiffres */
-#une{padding:34px 0 40px}
-.lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px}
-@media(max-width:820px){.lead{grid-template-columns:minmax(0,1fr)}}
-.kicker{color:var(--red);font-weight:800;margin-bottom:10px}
-.lead h1{font-size:clamp(32px,5.4vw,52px)}
-.lead p{font-size:17px;max-width:62ch}
-.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:6px solid var(--red)}
-.fig{padding:16px 14px 18px 0;border-bottom:1px solid var(--line)}
-.fig strong{display:block;font-stretch:112%;font-weight:900;font-size:clamp(34px,4.6vw,60px);line-height:1;white-space:nowrap}
-.fig span{color:var(--grey);font-size:14px}
-.src{font-size:14px;color:var(--grey)}
-.src a{color:var(--grey)}
-</style>
-<section id="une">
- <div class="wrap lead">
-  <div>
-   <div class="kicker">À la une · Europe</div>
-   <h1>Serbie : une usine d'explosifs détruite, le pays en deuil</h1>
-   <p>Des explosions en série ont soufflé une usine de munitions à Barič, près de Belgrade. Au moins 13 personnes sont mortes et environ 1800 ont été blessées. Le gouvernement a décrété trois jours de deuil national et renforcé la sécurité. Comme l'usine fournissait l'Ukraine, la piste d'un sabotage est évoquée et l'approvisionnement de l'Europe en munitions pourrait en pâtir.</p>
-   <p class="src">Sources : <a href="https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday">Euronews</a> · <a href="https://www.10things.news/p/10-things-global-news-14th-december">10 Things</a></p>
-  </div>
-  <div class="figs">
-   <div class="fig"><strong>13</strong><span>morts en Serbie (bilan provisoire)</span></div>
-   <div class="fig"><strong>61</strong><span>morts dans le séisme en Chine</span></div>
-   <div class="fig"><strong>+4,4&nbsp;%</strong><span>prix des transports publics suisses</span></div>
-   <div class="fig"><strong>4100</strong><span>francs, ou presque, pour l'AG</span></div>
-  </div>
- </div>
-</section>
-
-<style>
-/* Grilles d'articles communes */
-.band{padding:40px 0;border-top:6px solid var(--line)}
-.band.alt{background:var(--soft)}
-.head{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px}
-@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
-.head h2{font-size:clamp(32px,4.5vw,46px)}
-.head h2 i{font-style:normal;color:var(--red)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px}
-article{padding:16px 0 20px;border-top:1px solid var(--line)}
-article .t{color:var(--red);font-size:13px;font-weight:700}
-article h3{font-size:21px;margin:6px 0 8px}
-article p{margin:0 0 8px;color:var(--ink)}
-article .s{font-size:13px;color:var(--grey)}
-article .s a{color:var(--grey)}
-</style>
-<section id="suisse" class="band">
- <div class="wrap head">
-  <h2>Suisse<i>.</i></h2>
-  <div class="grid">
-   <article><div class="t">Transports</div><h3>Billets plus chers depuis dimanche</h3><p>Avec le changement d'horaire du 13 décembre, les tarifs des transports publics augmentent de 4,4 % en moyenne. Plusieurs abonnements annuels suivent, et l'AG frôle désormais les 4100 francs.</p><div class="s"><a href="https://www.rts.ch/info/suisse/">RTS</a></div></article>
-   <article><div class="t">Conseil fédéral</div><h3>Marco Chiesa reprend l'Économie</h3><p>Le nouveau conseiller fédéral dirigera le département de l'Économie. Ses six collègues conservent leur département.</p><div class="s"><a href="https://www.rts.ch/info/suisse/">RTS</a></div></article>
-   <article><div class="t">Environnement</div><h3>Des pesticides dans les places de jeux</h3><p>Des traces de pesticides ont été retrouvées sur environ trois quarts des places de jeux et cours d'école analysées en Suisse.</p><div class="s"><a href="https://www.rts.ch/info/suisse/">RTS</a></div></article>
-   <article><div class="t">Valais</div><h3>Constellation : bientôt un an</h3><p>À l'approche du premier anniversaire de l'incendie du bar de Crans-Montana, des parents de jeunes victimes témoignent de leur deuil.</p><div class="s"><a href="https://www.rts.ch/info/suisse/">RTS</a></div></article>
-   <article><div class="t">Routes</div><h3>Bouchons attendus pour les fêtes</h3><p>D'importantes perturbations sont annoncées sur le réseau routier suisse en cette fin d'année.</p><div class="s"><a href="https://www.rts.ch/info/suisse/">RTS</a></div></article>
-   <article><div class="t">Politique</div><h3>Jositsch veut en finir avec les « tickets »</h3><p>L'ancien socialiste Daniel Jositsch prépare un texte pour supprimer le système des candidatures officielles de parti au Conseil fédéral.</p><div class="s"><a href="https://www.rts.ch/info/suisse/">RTS</a></div></article>
-  </div>
- </div>
-</section>
-
-<section id="monde" class="band alt">
- <div class="wrap head">
-  <h2>Monde<i>.</i></h2>
-  <div class="grid">
-   <article><div class="t">Chine</div><h3>Séisme meurtrier dans le nord-ouest</h3><p>Un tremblement de terre de magnitude 5,8 a fait au moins 61 morts et plus de 100 blessés, et endommagé des milliers de maisons.</p><div class="s"><a href="https://sg.news.yahoo.com/latest-news-bulletin-december-14th-060032573.html">Reuters via Yahoo</a></div></article>
-   <article><div class="t">États-Unis</div><h3>Trump reçoit le G20 en Floride</h3><p>Le sommet du G20 se tient en Floride autour de Donald Trump. Vladimir Poutine y participera à distance, par vidéo.</p><div class="s"><a href="https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-matin">Euronews</a></div></article>
-   <article><div class="t">Moyen-Orient</div><h3>Iran : nouvelle escalade</h3><p>Trump évoque une offensive pour « en finir » avec l'Iran. Téhéran affirme avoir frappé une base américaine au Koweït, et trois pétroliers ont pris feu sur des mines près d'Ormuz.</p><div class="s"><a href="https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026">Newsquawk</a></div></article>
-   <article><div class="t">Belgique</div><h3>Bart De Wever démissionne</h3><p>Le Premier ministre belge jette l'éponge, sur fond de crise budgétaire.</p><div class="s"><a href="https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-mi-journee">Euronews</a></div></article>
-   <article><div class="t">Ukraine</div><h3>Un hôpital touché à Zaporijjia</h3><p>Des frappes russes ont touché un hôpital à Zaporijjia et une usine à Tchernihiv.</p><div class="s"><a href="https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-mi-journee">Euronews</a></div></article>
-   <article><div class="t">Europe</div><h3>Rome et Berlin dans la rue</h3><p>Manifestations massives à Rome contre Giorgia Meloni, et dans plus de 40 villes allemandes contre l'AfD.</p><div class="s"><a href="https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-matin">Euronews</a></div></article>
-   <article><div class="t">Espagne</div><h3>Puigdemont rentre d'exil</h3><p>De retour en Catalogne, Carles Puigdemont promet de relancer le mouvement indépendantiste.</p><div class="s"><a href="https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-matin">Euronews</a></div></article>
-   <article><div class="t">France</div><h3>Le gouvernement face à la censure</h3><p>L'Assemblée débat et vote aujourd'hui les motions de censure déposées par la gauche sur le budget de la Sécurité sociale 2027.</p><div class="s"><a href="https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-14-decembre-30faa3a1e93b0e409c3238f0d0225054">Boursorama</a></div></article>
-   <article><div class="t">Russie</div><h3>Le missile Sarmat en service</h3><p>Vladimir Poutine annonce que le missile nucléaire Sarmat est désormais opérationnel.</p><div class="s"><a href="https://www.10things.news/p/10-things-global-news-14th-december">10 Things</a></div></article>
-  </div>
- </div>
-</section>
-
-<section id="tech" class="band">
- <div class="wrap head">
-  <h2>Tech &amp; éco<i>.</i></h2>
-  <div class="grid">
-   <article><div class="t">Réseaux sociaux</div><h3>Panne mondiale chez Meta</h3><p>Instagram, WhatsApp et Facebook sont perturbés dans le monde entier depuis la nuit de dimanche à lundi.</p><div class="s"><a href="https://www.sortiraparis.com/actualites/a-paris/guides/220535-les-actualites-et-infos-de-ce-a-paris-et-en-ile-de-france">Sortiraparis</a></div></article>
-   <article><div class="t">Commerce</div><h3>Accord Canada–Inde</h3><p>Ottawa et New Delhi concluent un vaste accord commercial.</p><div class="s"><a href="https://www.10things.news/p/10-things-global-news-14th-december">10 Things</a></div></article>
-   <article><div class="t">Pétrole</div><h3>Le brut se reprend</h3><p>Après une chute de 6 % vendredi, le pétrole regagne du terrain, porté par les tensions autour de l'Iran.</p><div class="s"><a href="https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026">Newsquawk</a></div></article>
-   <article><div class="t">IA</div><h3>Les data centers du Japon vont doubler</h3><p>Portée par l'IA générative et le cloud, la demande japonaise en data centers devrait plus que doubler d'ici 2030.</p><div class="s"><a href="https://sg.news.yahoo.com/latest-news-bulletin-december-14th-060032573.html">Reuters via Yahoo</a></div></article>
-  </div>
- </div>
-</section>
-
-<section id="sport" class="band alt">
- <div class="wrap head">
-  <h2>Sport<i>.</i></h2>
-  <div class="grid">
-   <article><div class="t">Hockey sur glace</div><h3>La Suisse bat la Finlande 4-3 a.p.</h3><p>À Zurich, la troupe de Jan Cadieux termine l'étape suisse de l'Euro Hockey Tour par une victoire en prolongation, pour un bilan de deux succès et une défaite.</p><div class="s"><a href="https://www.rts.ch/sport/hockey/2026/article/euro-hockey-tour-la-suisse-bat-la-finlande-en-prolongation-29446775.html">RTS Sport</a></div></article>
-   <article><div class="t">Unihockey</div><h3>Pas de médaille au Mondial</h3><p>À Tampere, la Suisse s'incline 6-4 face à la Finlande, pays hôte, dans le match pour le bronze.</p><div class="s"><a href="https://www.rts.ch/sport/autres-sports/2026/article/mondial-d-unihockey-la-suisse-battue-par-la-finlande-6-4-29446767.html">RTS Sport</a></div></article>
-  </div>
- </div>
-</section>
-
-<style>
-/* Tendances Google : barres */
-#tendances{padding:40px 0 48px;border-top:6px solid var(--red)}
-.bars{list-style:none;margin:0;padding:0}
-.bars li{display:grid;grid-template-columns:130px minmax(0,1fr) 70px;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
-.bars b{font-stretch:112%;font-size:19px}
-.bars .bar{height:22px;background:var(--red)}
-.bars em{font-style:normal;text-align:end;color:var(--grey);font-size:14px}
-.note{color:var(--grey);font-size:14px;margin-top:14px}
-</style>
-<section id="tendances">
- <div class="wrap head">
-  <h2>Ce que la Suisse cherche<i>.</i></h2>
-  <div>
-   <ul class="bars">
-    <li><b>ski alpin</b><div class="bar" style="width:100%"></div><em>2000+</em></li>
-    <li><b>nyon</b><div class="bar" style="width:100%"></div><em>2000+</em></li>
-    <li><b>aare</b><div class="bar" style="width:50%"></div><em>1000+</em></li>
-    <li><b>putin</b><div class="bar" style="width:25%"></div><em>500+</em></li>
-    <li><b>démolition</b><div class="bar" style="width:10%"></div><em>200+</em></li>
-   </ul>
-   <p class="note">Recherches en forte hausse sur 24 heures, d'après <a href="https://trends.google.com/trending?geo=CH">Google Trends Suisse</a>. Google ne donne que des ordres de grandeur, et la liste change d'heure en heure.</p>
-  </div>
- </div>
-</section>
-
-<style>
-footer{background:var(--ink);color:var(--bg);padding:28px 0 36px;font-size:14px}
-footer a{color:var(--bg)}
-</style>
+<section id="une" class="une"><div class="wrap">
+<a class="card" href="articles/2026-12-14/serbie-explosion-usine-baric.html">
+ <div><div class="media"><svg viewBox="0 0 1600 900" role="img" aria-label="Illustration d&#x27;une usine en flammes, de nuit" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="900" fill="#1d1d1d"/><circle cx="1050" cy="520" r="330" fill="#e4002b" opacity=".35"/><circle cx="1050" cy="560" r="200" fill="#ff7a00" opacity=".55"/><g fill="#5a5a5a"><circle cx="420" cy="230" r="90"/><circle cx="520" cy="170" r="110"/><circle cx="660" cy="150" r="80"/><circle cx="1180" cy="220" r="120"/><circle cx="1320" cy="160" r="90"/></g><g fill="#0a0a0a"><rect x="380" y="300" width="70" height="320"/><rect x="560" y="260" width="70" height="360"/><path d="M200 900V600l250-140v140l250-140v140l250-140v140l250-140v140l250-140v440z"/></g><path d="M980 900l50-220 40 120 50-180 50 200 40-90 40 170z" fill="#ffb000"/></svg></div></div>
+ <div><div class="kicker">À la une · Europe</div><h1>Serbie : l&#x27;usine d&#x27;explosifs de Barič soufflée, le pays en deuil</h1><p>Une série d&#x27;explosions a rasé une usine de munitions près de Belgrade dans la nuit de vendredi à samedi. Le dernier bilan fait état d&#x27;au moins 13 morts et d&#x27;environ 1800 blessés. La piste du sabotage n&#x27;est pas écartée.</p><span class="more">Lire l'article</span></div>
+</a></div></section>
+<section id="suisse" class="band alt"><div class="wrap"><h2>Suisse<i>.</i></h2><div class="grid"><a href="articles/2026-12-14/transports-publics-hausse-prix-ag.html"><div class="media"><img src="https://images.unsplash.com/photo-1514970746-d4a465d514d0?w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Train rouge traversant un paysage de montagne" loading="lazy"></div><div class="t">Transports</div><h3>Train, bus, tram : ce qui coûte plus cher depuis dimanche</h3><p>Avec le nouvel horaire du 13 décembre, les billets et abonnements nationaux augmentent de 3,6 % en moyenne. L&#x27;AG de 2e classe passe à 4095 francs.</p></a></div></div></section>
+<section id="monde" class="band"><div class="wrap"><h2>Monde<i>.</i></h2><div class="grid"><a href="articles/2026-12-14/chine-seisme-nord-ouest.html"><div class="media"><svg viewBox="0 0 1600 900" role="img" aria-label="Illustration de maisons inclinées au-dessus d&#x27;un sol fissuré" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="900" fill="#efe6d8"/><rect y="560" width="1600" height="340" fill="#b9a68a"/><path d="M0 560h1600" stroke="#0e0e0e" stroke-width="8"/><path d="M760 560l-40 90 70 60-60 90 50 100" fill="none" stroke="#0e0e0e" stroke-width="14" stroke-linejoin="round"/><g transform="rotate(-8 450 560)"><rect x="330" y="360" width="240" height="200" fill="#fff" stroke="#0e0e0e" stroke-width="8"/><path d="M310 370l140-120 140 120z" fill="#e4002b" stroke="#0e0e0e" stroke-width="8"/></g><g transform="rotate(7 1150 560)"><rect x="1030" y="380" width="240" height="180" fill="#fff" stroke="#0e0e0e" stroke-width="8"/><path d="M1010 390l140-120 140 120z" fill="#e4002b" stroke="#0e0e0e" stroke-width="8"/></g><g fill="none" stroke="#0e0e0e" stroke-width="8" opacity=".5"><path d="M180 200q40-30 80 0t80 0"/><path d="M1300 160q40-30 80 0t80 0"/></g></svg></div><div class="t">Asie</div><h3>Séisme meurtrier dans le nord-ouest de la Chine</h3><p>Un tremblement de terre de magnitude 5,8 a fait au moins 61 morts et plus de 120 blessés lundi. Des milliers de maisons sont endommagées.</p></a><a href="articles/2026-12-14/g20-miami-trump-doral.html"><div class="media"><img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Gratte-ciel de Miami au bord de l&#x27;eau" loading="lazy"></div><div class="t">Diplomatie</div><h3>G20 : Trump reçoit le monde dans son golf de Miami</h3><p>Le sommet des vingt plus grandes économies s&#x27;ouvre ce lundi au Trump National Doral. Vladimir Poutine y participera par vidéo, l&#x27;Afrique du Sud n&#x27;est pas invitée.</p></a><a href="articles/2026-12-14/belgique-de-wever-demission.html"><div class="media"><img src="https://images.unsplash.com/photo-1786521642914-3027f5e34836?w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="La Grand-Place de Bruxelles et ses façades gothiques" loading="lazy"></div><div class="t">Europe</div><h3>Belgique : Bart De Wever jette l&#x27;éponge</h3><p>Faute d&#x27;accord sur le budget 2027, le Premier ministre belge a démissionné samedi. Son gouvernement reste en place pour gérer les affaires courantes.</p></a><a href="articles/2026-12-14/iran-ormuz-petroliers-escalade.html"><div class="media"><svg viewBox="0 0 1600 900" role="img" aria-label="Illustration d&#x27;un pétrolier en mer, avec une flamme sur le pont" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="900" fill="#0f2740"/><rect y="560" width="1600" height="340" fill="#123a5c"/><path d="M300 520h900l-80 140H380z" fill="#0a0a0a"/><rect x="980" y="400" width="140" height="120" fill="#0a0a0a"/><rect x="1020" y="360" width="40" height="40" fill="#0a0a0a"/><rect x="420" y="490" width="520" height="30" fill="#e4002b"/><path d="M640 490c-30-60 20-90 10-150 50 40 70 90 40 150z" fill="#ffb000"/><g fill="none" stroke="#2f6a96" stroke-width="10" stroke-linecap="round"><path d="M80 720q60-30 120 0t120 0"/><path d="M1260 760q60-30 120 0t120 0"/><path d="M640 820q60-30 120 0t120 0"/></g></svg></div><div class="t">Moyen-Orient</div><h3>Iran : pétroliers en feu près d&#x27;Ormuz, Trump menace</h3><p>Trois pétroliers ont heurté des mines à l&#x27;est du détroit d&#x27;Ormuz. Donald Trump évoque une offensive pour « en finir » avec l&#x27;Iran.</p></a></div></div></section>
+<section id="eco" class="band alt"><div class="wrap"><h2>Tech &amp; éco<i>.</i></h2><div class="grid"><a href="articles/2026-12-14/panne-whatsapp-instagram-meta.html"><div class="media"><svg viewBox="0 0 1600 900" role="img" aria-label="Illustration d&#x27;un smartphone affichant une bulle de message barrée" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="900" fill="#e4002b"/><rect x="600" y="110" width="400" height="700" rx="50" fill="#0e0e0e"/><rect x="630" y="170" width="340" height="560" rx="12" fill="#fff"/><path d="M690 300h220a30 30 0 0 1 30 30v130a30 30 0 0 1-30 30H760l-60 50v-50h-10a30 30 0 0 1-30-30V330a30 30 0 0 1 30-30z" fill="#f1f1f1" stroke="#0e0e0e" stroke-width="8"/><path d="M730 350l140 100M870 350L730 450" stroke="#e4002b" stroke-width="22" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" opacity=".9"><path d="M1130 380a180 180 0 0 1 0 200"/><path d="M1220 320a280 280 0 0 1 0 320"/><path d="M470 380a180 180 0 0 0 0 200"/><path d="M380 320a280 280 0 0 0 0 320"/></g></svg></div><div class="t">Réseaux sociaux</div><h3>WhatsApp, Instagram, Facebook : panne mondiale chez Meta</h3><p>Depuis la nuit de dimanche à lundi, les applications de Meta sont perturbées dans le monde entier. En Suisse, « WhatsApp Störung » fait partie des recherches les plus en hausse.</p></a></div></div></section>
+<section id="sport" class="band"><div class="wrap"><h2>Sport<i>.</i></h2><div class="grid"><a href="articles/2026-12-14/hockey-suisse-finlande-euro-hockey-tour.html"><div class="media"><img src="https://images.unsplash.com/photo-1545471977-94cac22e71ed?w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Joueurs de hockey sur glace en action sur la patinoire" loading="lazy"></div><div class="t">Hockey sur glace</div><h3>Hockey : la Suisse renverse la Finlande en prolongation</h3><p>À Zurich, la Nati de Jan Cadieux s&#x27;est imposée 4-3 après prolongation et termine l&#x27;étape suisse de l&#x27;Euro Hockey Tour sur une note positive.</p></a></div></div></section>
+<section id="tendances" class="band"><div class="wrap"><h2>Ce que la Suisse cherche<i>.</i></h2><ul class="bars"><li><b>slalom</b><div class="bar" style="width:100%"></div><em>10 k+</em></li><li><b>Real Madrid – Osasuna</b><div class="bar" style="width:100%"></div><em>10 k+</em></li><li><b>Steinach</b><div class="bar" style="width:50%"></div><em>5 k+</em></li><li><b>Lee Majors</b><div class="bar" style="width:50%"></div><em>5 k+</em></li><li><b>WhatsApp Störung</b><div class="bar" style="width:20%"></div><em>2 k+</em></li></ul><p class="note">Recherches en plus forte hausse en Suisse sur les dernières 24 heures, en nombre approximatif de recherches. La liste change d&#x27;heure en heure. Source : <a href="https://trends.google.com/trending?geo=CH">Google Trends Suisse</a>.</p></div></section>
 <footer>
  <div class="wrap">
-  <p><strong>L'actu du jour</strong> — revue de presse du 14 décembre 2026. Les sujets sont résumés à partir des sources liées sous chaque article. Les bilans peuvent encore évoluer. Revue de presse préparée chaque matin avec l'aide d'une intelligence artificielle.</p>
+  <p><strong>L'actu du jour</strong> — revue de l'actualité suisse et internationale, choisie chaque matin parmi les sujets les plus recherchés sur Google en Suisse.</p>
+  <p>Articles rédigés avec l'aide d'une intelligence artificielle à partir de plusieurs sources, citées en bas de chaque article. Les bilans et chiffres peuvent évoluer après publication.</p>
+  <p>Photos : Unsplash, sous licence Unsplash. Illustrations : L'actu du jour.</p>
  </div>
 </footer>
-
 </body>
 </html>

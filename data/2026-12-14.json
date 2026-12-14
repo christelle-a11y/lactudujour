@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-14",
+  "date_label": "Lundi 14 décembre 2026",
+  "updated": "14 h 30",
+  "description": "L'actu du lundi 14 décembre 2026 : explosion meurtrière en Serbie, hausse des prix des transports publics suisses, séisme en Chine, G20 à Miami, panne de WhatsApp et victoire de la Suisse en hockey.",
+  "une": "serbie-explosion-usine-baric",
+  "sections": [
+    {
+      "id": "suisse",
+      "title": "Suisse"
+    },
+    {
+      "id": "monde",
+      "title": "Monde"
+    },
+    {
+      "id": "eco",
+      "title": "Tech & éco"
+    },
+    {
+      "id": "sport",
+      "title": "Sport"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "serbie-explosion-usine-baric",
+      "section": "monde",
+      "rubrique": "Europe",
+      "title": "Serbie : l'usine d'explosifs de Barič soufflée, le pays en deuil",
+      "chapo": "Une série d'explosions a rasé une usine de munitions près de Belgrade dans la nuit de vendredi à samedi. Le dernier bilan fait état d'au moins 13 morts et d'environ 1800 blessés. La piste du sabotage n'est pas écartée.",
+      "image": {
+        "type": "illustration",
+        "picto": "usine",
+        "alt": "Illustration d'une usine en flammes, de nuit"
+      },
+      "body": [
+        "La première détonation a retenti samedi 12 décembre vers 3 h 30 du matin à l'usine Prva Iskra de Barič, une petite ville d'environ 6000 habitants située à une trentaine de kilomètres au sud-ouest de Belgrade. Plusieurs explosions ont suivi, provoquant un vaste incendie et des destructions jusque dans les quartiers voisins.",
+        "Les bilans se sont alourdis au fil du week-end. Samedi, la police parlait d'au moins sept morts et de plus de 1300 blessés ; le gouvernement a ensuite annoncé 11 morts et plus de 1600 blessés. Lundi, les autorités faisaient état d'au moins 13 morts et de quelque 1800 blessés. La Serbie a décrété trois jours de deuil national.",
+        "## Une usine stratégique",
+        "Prva Iskra est l'un des sites clés de l'industrie de défense serbe : l'entreprise fabrique et transforme des explosifs destinés à la production de munitions. Selon le ministre de la Défense, seul un petit nombre d'employés se trouvaient dans l'usine au moment de la première explosion. Le souffle a endommagé des maisons dans la ville et forcé des évacuations.",
+        "## Sabotage ? L'enquête est ouverte",
+        "Le contexte est sensible : l'usine produit des explosifs pour des munitions qui finissent en Ukraine, et la justice serbe a récemment inculpé sept personnes soupçonnées d'avoir fait transiter des explosifs et des drones russes vers l'Union européenne. Des analystes estiment que la destruction du site pourrait peser sur l'approvisionnement de l'Europe en munitions.",
+        "La catastrophe survient en pleine transition politique : en octobre, un mouvement issu des manifestations étudiantes a battu aux élections le gouvernement d'Aleksandar Vučić, et le pays est dirigé par un gouvernement intérimaire. La sécurité a été renforcée autour du site, d'où la fumée s'élevait encore dimanche.",
+        "La catastrophe survient en pleine transition politique : en octobre, un mouvement issu des manifestations étudiantes a battu aux élections le gouvernement d'Aleksandar Vučić, et le pays est dirigé par un gouvernement intérimaire. La sécurité a été renforcée autour du site, où la fumée s'élevait encore lundi."
+      ],
+      "sources": [
+        {
+          "name": "AP, via WTOC — Blast at explosives factory causes fatalities",
+          "url": "https://www.wtoc.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/"
+        },
+        {
+          "name": "AFP, via Kuwait Times — Massive blasts at Serbia factory kill 11",
+          "url": "https://kuwaittimes.com/article/55414/world/massive-blasts-at-serbia-factory-kill-11-injure-1600/"
+        },
+        {
+          "name": "Euronews — L'info du jour, 14 décembre 2026",
+          "url": "https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-matin"
+        },
+        {
+          "name": "Euronews — Latest news bulletin, 14 décembre (midi)",
+          "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday"
+        },
+        {
+          "name": "10 Things — Global news, 14 décembre 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-14th-december"
+        },
+        {
+          "name": "Reuters, via ThePrint — Serbia indicts seven for smuggling Russian explosives",
+          "url": "https://theprint.in/world/serbia-indicts-seven-for-smuggling-russian-explosives-and-drones-to-eu/3120934/"
+        }
+      ]
+    },
+    {
+      "slug": "transports-publics-hausse-prix-ag",
+      "section": "suisse",
+      "rubrique": "Transports",
+      "title": "Train, bus, tram : ce qui coûte plus cher depuis dimanche",
+      "chapo": "Avec le nouvel horaire du 13 décembre, les billets et abonnements nationaux augmentent de 3,6 % en moyenne. L'AG de 2e classe passe à 4095 francs.",
+      "image": {
+        "type": "photo",
+        "src": "https://images.unsplash.com/photo-1514970746-d4a465d514d0",
+        "alt": "Train rouge traversant un paysage de montagne",
+        "author": "Johannes Hofmann",
+        "page_url": "https://unsplash.com/photos/approaching-red-train-across-mountains-PM5a_R83-YQ"
+      },
+      "body": [
+        "C'est la fin de trois années de stabilité. Depuis le changement d'horaire du dimanche 13 décembre, les billets et abonnements valables dans toute la Suisse sont plus chers. La hausse moyenne atteint 3,6 %, selon la branche des transports publics réunie au sein de l'Alliance SwissPass.",
+        "## L'AG au-dessus de 4000 francs",
+        "L'abonnement général de 2e classe pour adulte coûte désormais 4095 francs, contre 3995 francs jusqu'ici. En 1re classe, il passe à 6770 francs. Le demi-tarif pour adulte prend 5 francs. Pour les enfants, les jeunes et les familles, les prix ne bougent pas ou très peu.",
+        "La facture aurait pu être plus salée. Au printemps, l'Alliance SwissPass avait annoncé une hausse moyenne de 3,9 %, avec un AG de 2e classe à 4195 francs. Après des discussions avec le Surveillant des prix, la branche a réduit de 100 francs l'augmentation prévue pour l'AG.",
+        "## Pourquoi cette hausse",
+        "La branche invoque la hausse des coûts du matériel, du personnel et de l'énergie, ainsi que la nécessité d'investir pour absorber une demande en croissance. Les associations de consommateurs, elles, estiment que des hausses répétées rendent le train moins attractif et réclament des tarifs plus équitables et plus transparents.",
+        "Les voyageurs occasionnels pourraient être les plus touchés : plusieurs réseaux régionaux suppriment aussi les rabais sur les cartes multicourses, ce qui peut renchérir certains trajets jusqu'à 20 %.",
+        "Côté horaire, peu de changements en Suisse romande. Un renforcement des liaisons de l'Arc lémanique vers la France est prévu, avec le retour de trois TGV quotidiens entre Lausanne et Paris via Genève dès avril 2027."
+      ],
+      "sources": [
+        {
+          "name": "La Télé / Keystone-ATS — Nouvel horaire CFF dès le 13 décembre",
+          "url": "https://latele.ch/articles/nouvel-horaire-cff-des-le-13-decembre-hausse-des-prix-a-la-cle"
+        },
+        {
+          "name": "blue News / Keystone-ATS — La hausse de l'AG sera moins forte qu'annoncé",
+          "url": "https://www.bluewin.ch/fr/infos/economie/la-hausse-des-prix-de-l-ag-sera-moins-forte-qu-annonc-li.3551888"
+        },
+        {
+          "name": "Surveillance des prix — Communiqué du 4 août 2026",
+          "url": "https://www.preisueberwacher.admin.ch/dam/pue/fr/dokumente/presse/Communiqu%C3%A9%20de%20presse%20concernant%20le%20r%C3%A8glement%20amiable%20avec%20Alliance%20SwissPass%20et%20les%20CFF.pdf.download.pdf/Communiqu%C3%A9%20de%20presse%20concernant%20le%20r%C3%A8glement%20amiable%20avec%20Alliance%20SwissPass%20et%20les%20CFF.pdf"
+        },
+        {
+          "name": "Econostrum — Cartes multicourses plus chères",
+          "url": "https://econostrum.info/suisse/?p=113754"
+        },
+        {
+          "name": "RTS — Actualité Suisse",
+          "url": "https://www.rts.ch/info/suisse/"
+        }
+      ]
+    },
+    {
+      "slug": "chine-seisme-nord-ouest",
+      "section": "monde",
+      "rubrique": "Asie",
+      "title": "Séisme meurtrier dans le nord-ouest de la Chine",
+      "chapo": "Un tremblement de terre de magnitude 5,8 a fait au moins 61 morts et plus de 120 blessés lundi. Des milliers de maisons sont endommagées.",
+      "image": {
+        "type": "illustration",
+        "picto": "seisme",
+        "alt": "Illustration de maisons inclinées au-dessus d'un sol fissuré"
+      },
+      "body": [
+        "Un séisme de magnitude 5,8 a frappé lundi 14 décembre le nord-ouest de la Chine. Selon les médias d'État, il a fait au moins 61 morts et 121 blessés, et endommagé des milliers de maisons. Les premiers bilans, publiés dans la matinée, faisaient état de 39 morts et de dizaines de personnes prises au piège.",
+        "Les secours ont été déployés dans les zones touchées pour rechercher les personnes encore prises au piège. Le bilan reste provisoire.",
+        "## Une région sismique",
+        "La province du Qinghai avait déjà été secouée par plusieurs séismes cette année, notamment en juin. Le froid de l'hiver complique les opérations de secours et l'hébergement des sinistrés.",
+        "Comme souvent dans ces régions rurales et montagneuses, les dégâts sont aggravés par des habitations anciennes peu résistantes et par le froid de l'hiver, qui complique les opérations de secours et l'hébergement des sinistrés."
+      ],
+      "sources": [
+        {
+          "name": "Reuters, via Yahoo — Latest news bulletin, 14 décembre 2026",
+          "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-14th-060032573.html"
+        },
+        {
+          "name": "Yahoo News — Catching Our Eye, 14 décembre 2026",
+          "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080043627.html"
+        },
+        {
+          "name": "Boursorama / Reuters — Séisme de décembre 2023 dans le Gansu",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/un-seisme-dans-le-nord-ouest-de-la-chine-fait-126-morts-ef885c449f78fc9dfb0ba153325d3212"
+        },
+        {
+          "name": "Gulf News — Earthquake jolts northwestern China",
+          "url": "https://gulfnews.com/world/asia/magnitude-53-earthquake-jolts-northwestern-china-1.500592795"
+        }
+      ]
+    },
+    {
+      "slug": "g20-miami-trump-doral",
+      "section": "monde",
+      "rubrique": "Diplomatie",
+      "title": "G20 : Trump reçoit le monde dans son golf de Miami",
+      "chapo": "Le sommet des vingt plus grandes économies s'ouvre ce lundi au Trump National Doral. Vladimir Poutine y participera par vidéo, l'Afrique du Sud n'est pas invitée.",
+      "image": {
+        "type": "photo",
+        "src": "https://images.unsplash.com/photo-1535498730771-e735b998cd64",
+        "alt": "Gratte-ciel de Miami au bord de l'eau",
+        "author": "Muzammil Soorma",
+        "page_url": "https://unsplash.com/photos/body-of-water-near-of-city-high-rise-buildings-KTdzeb28jyo"
+      },
+      "body": [
+        "Les dirigeants du G20 se retrouvent lundi 14 et mardi 15 décembre au Trump National Doral, le complexe de golf de Donald Trump près de Miami. C'est la première fois depuis 17 ans que les États-Unis accueillent ce sommet.",
+        "Le choix du lieu fait débat : il alimente les accusations de conflit d'intérêts contre le président américain. La Maison-Blanche assure que le complexe accueille le sommet à prix coûtant et n'en tire aucun bénéfice.",
+        "## Un programme resserré",
+        "Washington a voulu un G20 « recentré sur l'essentiel » : déréglementation et croissance économique. Les thèmes chers aux éditions précédentes, comme le climat, ont été écartés. Signe des tensions, l'Afrique du Sud, membre fondateur du groupe, n'a pas été invitée. En revanche, Donald Trump a convié une quinzaine de pays non membres, dont le Qatar et les Émirats arabes unis, directement concernés par le conflit dans le Golfe.",
+        "## Poutine à distance, Xi sur place",
+        "Le président chinois Xi Jinping est attendu à Miami, où il devrait rencontrer Donald Trump. Vladimir Poutine, visé par un mandat d'arrêt de la Cour pénale internationale, participera par vidéo. Le Premier ministre britannique a annoncé qu'il réclamerait un cessez-le-feu immédiat en Ukraine s'il se retrouve face au président russe.",
+        "Plutôt qu'une déclaration commune, qui exige un consensus, les observateurs s'attendent à une simple déclaration de la présidence américaine résumant les échanges."
+      ],
+      "sources": [
+        {
+          "name": "AFP, via Le Petit Journal — Trump, affaibli, accueille le G20 en maître de maison",
+          "url": "https://lepetitjournal.com/new-york/actualite/trump-affaibli-accueille-le-g20-en-maitre-de-maison-461933"
+        },
+        {
+          "name": "Gray DC — See who is attending the G20 summit",
+          "url": "https://www.wdbj7.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/?outputType=amp"
+        },
+        {
+          "name": "Chicago Council on Global Affairs — What to expect from the 2026 summit",
+          "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+        },
+        {
+          "name": "CBS News — Trump announces plans to host G20 at Doral",
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida"
+        },
+        {
+          "name": "Euronews — L'info du jour, 14 décembre 2026",
+          "url": "https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-matin"
+        },
+        {
+          "name": "Yahoo News — Catching Our Eye, 14 décembre 2026",
+          "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080043627.html"
+        }
+      ]
+    },
+    {
+      "slug": "belgique-de-wever-demission",
+      "section": "monde",
+      "rubrique": "Europe",
+      "title": "Belgique : Bart De Wever jette l'éponge",
+      "chapo": "Faute d'accord sur le budget 2027, le Premier ministre belge a démissionné samedi. Son gouvernement reste en place pour gérer les affaires courantes.",
+      "image": {
+        "type": "photo",
+        "src": "https://images.unsplash.com/photo-1786521642914-3027f5e34836",
+        "alt": "La Grand-Place de Bruxelles et ses façades gothiques",
+        "author": "Samuel Isaacs",
+        "page_url": "https://unsplash.com/photos/grand-place-gothic-architecture-in-brussels-weAm43Qu5Ag"
+      },
+      "body": [
+        "La Belgique entre à nouveau en crise politique. Samedi 12 décembre, le Palais royal a annoncé la démission du Premier ministre Bart De Wever, après l'échec de sa coalition de cinq partis à s'entendre sur le budget de l'an prochain. Le gouvernement continue d'expédier les affaires courantes.",
+        "## Un conclave sans issue",
+        "Le chef du gouvernement et les présidents des partis de la majorité (N-VA, Vooruit, CD&V, MR et Les Engagés) étaient réunis depuis plusieurs jours en conclave budgétaire. La quatrième journée de discussions s'est achevée dans la nuit de vendredi à samedi, sans accord.",
+        "Ce n'est pas la première alerte. Début novembre déjà, Bart De Wever avait présenté sa démission au roi Philippe, qui l'avait refusée en demandant la reprise des négociations. Un délai de cinquante jours avait alors été fixé pour trouver un compromis.",
+        "## Des finances sous pression",
+        "L'enjeu est lourd : la dette publique belge dépasse 735 milliards d'euros, soit plus de 110 % du produit intérieur brut. Sans budget voté, le pays démarrera 2027 sous le régime des « douzièmes provisoires », un budget d'urgence calqué sur l'exercice précédent, comme ce fut déjà le cas au début de 2026."
+      ],
+      "sources": [
+        {
+          "name": "Euronews — L'info du jour, 14 décembre 2026 (mi-journée)",
+          "url": "https://fr.euronews.com/video/2026/12/14/linfo-du-jour-14-decembre-2026-mi-journee"
+        },
+        {
+          "name": "DH / Belga — Le conclave budgétaire achève sa quatrième journée sans accord",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/crise-gouvernementale-le-conclave-budgetaire-acheve-sa-quatrieme-journee-sans-accord-NFLZWM4K5ZFDLKRE4DJZAOVK3Y/"
+        },
+        {
+          "name": "Euronews — Le roi refuse la démission du Premier ministre (novembre)",
+          "url": "https://fr.euronews.com/2026/11/06/belgique-le-roi-refuse-la-demission-du-premier-ministre-et-demande-de-reprendre-les-negoci"
+        },
+        {
+          "name": "Euronews — De Wever remet sa démission au roi (novembre)",
+          "url": "https://fr.euronews.com/2026/11/02/belgique-le-premier-ministre-bart-de-wever-remet-sa-demission-au-roi-philippe"
+        },
+        {
+          "name": "Political.org — Belgian government collapses",
+          "url": "https://political.org/2026/12/12/belgian-government-collapses-as-prime-minister-bart-de-wever-resigns-over-budget-deadlock/"
+        }
+      ]
+    },
+    {
+      "slug": "iran-ormuz-petroliers-escalade",
+      "section": "monde",
+      "rubrique": "Moyen-Orient",
+      "title": "Iran : pétroliers en feu près d'Ormuz, Trump menace",
+      "chapo": "Trois pétroliers ont heurté des mines à l'est du détroit d'Ormuz. Donald Trump évoque une offensive pour « en finir » avec l'Iran.",
+      "image": {
+        "type": "illustration",
+        "picto": "petrole",
+        "alt": "Illustration d'un pétrolier en mer, avec une flamme sur le pont"
+      },
+      "body": [
+        "La tension est encore montée d'un cran dans le Golfe. Selon la marine iranienne, trois pétroliers ont pris feu après avoir heurté des mines à l'est du détroit d'Ormuz, passage clé du commerce mondial de pétrole.",
+        "Les Gardiens de la révolution affirment par ailleurs avoir détruit un centre de contrôle de drones américains sur la base d'Ali Al Salem, au Koweït. Ces affirmations n'ont pas été confirmées de source indépendante.",
+        "## Washington hausse le ton",
+        "Donald Trump a déclaré que les États-Unis pourraient passer à l'offensive contre l'Iran pour « en finir », et qu'il faudrait peut-être aussi réagir aux frappes des Houthis contre l'Arabie saoudite. Selon un haut responsable américain, il exige par ailleurs que Riyad normalise ses relations avec Israël avant tout accord donnant au royaume accès à la technologie nucléaire américaine.",
+        "## Le pétrole réagit",
+        "Sur les marchés, le brut a regagné lundi une partie du terrain perdu vendredi, quand il avait chuté d'environ 6 %. Le conflit sera aussi dans toutes les têtes au G20 de Miami, où le Qatar et les Émirats arabes unis ont été invités."
+      ],
+      "sources": [
+        {
+          "name": "Newsquawk — Daily European Opening News, 14 décembre 2026",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026"
+        },
+        {
+          "name": "AFP, via Le Petit Journal — G20 à Miami",
+          "url": "https://lepetitjournal.com/new-york/actualite/trump-affaibli-accueille-le-g20-en-maitre-de-maison-461933"
+        }
+      ]
+    },
+    {
+      "slug": "panne-whatsapp-instagram-meta",
+      "section": "eco",
+      "rubrique": "Réseaux sociaux",
+      "title": "WhatsApp, Instagram, Facebook : panne mondiale chez Meta",
+      "chapo": "Depuis la nuit de dimanche à lundi, les applications de Meta sont perturbées dans le monde entier. En Suisse, « WhatsApp Störung » fait partie des recherches les plus en hausse.",
+      "image": {
+        "type": "illustration",
+        "picto": "reseau",
+        "alt": "Illustration d'un smartphone affichant une bulle de message barrée"
+      },
+      "body": [
+        "Instagram, WhatsApp et Facebook connaissent une panne mondiale depuis la nuit de dimanche à lundi. En Suisse, les recherches « WhatsApp Störung » et « Instagram Störung » ont fortement augmenté sur Google ce lundi.",
+        "La cause de la panne n'était pas connue lundi midi. Lors des pannes précédentes, Meta avait invoqué des problèmes techniques internes, ses applications partageant la même infrastructure.",
+        "## Une série noire",
+        "Ce n'est pas la première fois cette année : le 12 juin 2026, une panne majeure avait déjà paralysé Facebook, Instagram, WhatsApp et Messenger pendant plusieurs heures dans de nombreux pays. Des incidents comparables avaient aussi touché le groupe en 2024.",
+        "## Que faire en attendant ?",
+        "Inutile de désinstaller l'application ou de réinitialiser son téléphone : le problème vient des serveurs de Meta. Pour les messages urgents, mieux vaut passer par les SMS, un appel ou une autre messagerie, et vérifier l'état du service sur un site de suivi des pannes."
+      ],
+      "sources": [
+        {
+          "name": "Sortiraparis — Panne Instagram, WhatsApp, Facebook, 14 décembre 2026",
+          "url": "https://www.sortiraparis.com/actualites/a-paris/guides/220535-les-actualites-et-infos-de-ce-a-paris-et-en-ile-de-france"
+        },
+        {
+          "name": "KioskNews — Daily Briefing, 14 décembre 2026",
+          "url": "https://kiosknews.app/briefing/2026-12-14"
+        },
+        {
+          "name": "Google Trends Suisse",
+          "url": "https://trends.google.com/trending?geo=CH"
+        },
+        {
+          "name": "La Presse (Tunisie) — Panne du 12 juin 2026",
+          "url": "https://www.lapresse.tn/?p=4340105"
+        }
+      ]
+    },
+    {
+      "slug": "hockey-suisse-finlande-euro-hockey-tour",
+      "section": "sport",
+      "rubrique": "Hockey sur glace",
+      "title": "Hockey : la Suisse renverse la Finlande en prolongation",
+      "chapo": "À Zurich, la Nati de Jan Cadieux s'est imposée 4-3 après prolongation et termine l'étape suisse de l'Euro Hockey Tour sur une note positive.",
+      "image": {
+        "type": "photo",
+        "src": "https://images.unsplash.com/photo-1545471977-94cac22e71ed",
+        "alt": "Joueurs de hockey sur glace en action sur la patinoire",
+        "author": "Markus Spiske",
+        "page_url": "https://unsplash.com/photos/people-playing-ice-hockey-XHTBZpRBoi0"
+      },
+      "body": [
+        "L'équipe de Suisse a conclu son tournoi à domicile par une victoire. Dimanche à Zurich, les hommes de Jan Cadieux ont battu la Finlande 4-3 après prolongation, pour leur dernier match de l'étape suisse de l'Euro Hockey Tour.",
+        "Les Suisses ont longtemps cru l'emporter dans le temps réglementaire, avant d'être rejoints. Ils ont finalement fait la différence dans la prolongation.",
+        "## Un bilan qui rassure",
+        "Ce succès permet à la Nati de terminer l'étape zurichoise avec deux victoires pour une défaite, après un revers 3-1 contre la Tchéquie lors du deuxième match. Un bilan encourageant après le premier tournoi de la saison, début novembre à Helsinki, conclu sur trois défaites.",
+        "L'Euro Hockey Tour sert de banc d'essai aux grandes nations européennes avant le Championnat du monde du printemps. Pour Jan Cadieux, ces rendez-vous permettent de tester des joueurs et des systèmes de jeu."
+      ],
+      "sources": [
+        {
+          "name": "RTS Sport — La Suisse défait la Finlande en prolongation",
+          "url": "https://www.rts.ch/sport/hockey/2026/article/euro-hockey-tour-la-suisse-bat-la-finlande-en-prolongation-29446775.html"
+        },
+        {
+          "name": "Google Trends Suisse",
+          "url": "https://trends.google.com/trending?geo=CH"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "term": "slalom",
+      "volume": "10 k+",
+      "width": 100
+    },
+    {
+      "term": "Real Madrid – Osasuna",
+      "volume": "10 k+",
+      "width": 100
+    },
+    {
+      "term": "Steinach",
+      "volume": "5 k+",
+      "width": 50
+    },
+    {
+      "term": "Lee Majors",
+      "volume": "5 k+",
+      "width": 50
+    },
+    {
+      "term": "WhatsApp Störung",
+      "volume": "2 k+",
+      "width": 20
+    }
+  ],
+  "trends_note": "Recherches en plus forte hausse en Suisse sur les dernières 24 heures, en nombre approximatif de recherches. La liste change d'heure en heure."
+}
