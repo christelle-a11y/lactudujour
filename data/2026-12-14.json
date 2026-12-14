@@ -69,6 +69,11 @@
           "name": "Reuters, via ThePrint — Serbia indicts seven for smuggling Russian explosives",
           "url": "https://theprint.in/world/serbia-indicts-seven-for-smuggling-russian-explosives-and-drones-to-eu/3120934/"
         }
+      ],
+      "essentiel": [
+        "Des explosions en série ont détruit l'usine d'explosifs Prva Iskra à Barič, à une trentaine de kilomètres de Belgrade, samedi vers 3 h 30.",
+        "Le bilan atteint au moins 13 morts et environ 1800 blessés ; trois jours de deuil national ont été décrétés.",
+        "Le parquet chargé du crime organisé enquête et n'exclut aucune piste, y compris le sabotage."
       ]
     },
     {
@@ -115,7 +120,13 @@
           "name": "RTS — Actualité Suisse",
           "url": "https://www.rts.ch/info/suisse/"
         }
-      ]
+      ],
+      "essentiel": [
+        "Depuis le 13 décembre, les billets et abonnements nationaux coûtent en moyenne 3,6 % de plus.",
+        "L'AG de 2e classe passe de 3995 à 4095 francs, celui de 1re classe à 6770 francs ; le demi-tarif prend 5 francs.",
+        "La hausse a été réduite après une négociation avec le Surveillant des prix."
+      ],
+      "suisse": "Pour un pendulaire titulaire d'un AG de 2e classe, la hausse représente 100 francs de plus par an. Les familles et les jeunes sont largement épargnés, tandis que les voyageurs occasionnels peuvent être touchés par la suppression de certains rabais sur les cartes multicourses."
     },
     {
       "slug": "chine-seisme-nord-ouest",
@@ -152,6 +163,11 @@
           "name": "Gulf News — Earthquake jolts northwestern China",
           "url": "https://gulfnews.com/world/asia/magnitude-53-earthquake-jolts-northwestern-china-1.500592795"
         }
+      ],
+      "essentiel": [
+        "Un séisme de magnitude 5,8 a frappé le nord-ouest de la Chine lundi 14 décembre.",
+        "Au moins 61 personnes sont mortes et plus de 120 ont été blessées, selon les médias d'État.",
+        "Des milliers de maisons sont endommagées ; le bilan reste provisoire."
       ]
     },
     {
@@ -201,7 +217,13 @@
           "name": "Yahoo News — Catching Our Eye, 14 décembre 2026",
           "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080043627.html"
         }
-      ]
+      ],
+      "essentiel": [
+        "Le sommet du G20 se tient les 14 et 15 décembre au Trump National Doral, près de Miami.",
+        "Xi Jinping est attendu sur place, Vladimir Poutine participera par vidéo, l'Afrique du Sud n'est pas invitée.",
+        "Le programme est centré sur la déréglementation et la croissance économique."
+      ],
+      "suisse": "La Suisse n'est pas membre du G20. Elle ne siège donc pas à la table des chefs d'État et de gouvernement réunis à Miami, mais les décisions économiques et commerciales qui y sont discutées concernent directement une économie aussi tournée vers l'exportation que la sienne."
     },
     {
       "slug": "belgique-de-wever-demission",
@@ -245,6 +267,11 @@
           "name": "Political.org — Belgian government collapses",
           "url": "https://political.org/2026/12/12/belgian-government-collapses-as-prime-minister-bart-de-wever-resigns-over-budget-deadlock/"
         }
+      ],
+      "essentiel": [
+        "Le Premier ministre belge Bart De Wever a démissionné samedi 12 décembre, faute d'accord sur le budget 2027.",
+        "Son gouvernement de cinq partis reste en place pour gérer les affaires courantes.",
+        "Sans budget voté, la Belgique démarrera 2027 avec un budget d'urgence, les « douzièmes provisoires »."
       ]
     },
     {
@@ -275,7 +302,13 @@
           "name": "AFP, via Le Petit Journal — G20 à Miami",
           "url": "https://lepetitjournal.com/new-york/actualite/trump-affaibli-accueille-le-g20-en-maitre-de-maison-461933"
         }
-      ]
+      ],
+      "essentiel": [
+        "Selon la marine iranienne, trois pétroliers ont pris feu après avoir heurté des mines à l'est du détroit d'Ormuz.",
+        "Donald Trump évoque une offensive pour « en finir » avec l'Iran.",
+        "Le pétrole a regagné lundi une partie de sa chute d'environ 6 % de vendredi."
+      ],
+      "suisse": "La Suisse importe la totalité de son pétrole. Les variations du prix du brut se répercutent en général, avec un décalage, sur les prix de l'essence, du diesel et du mazout de chauffage, un poste important pour de nombreux ménages en hiver."
     },
     {
       "slug": "panne-whatsapp-instagram-meta",
@@ -313,6 +346,11 @@
           "name": "La Presse (Tunisie) — Panne du 12 juin 2026",
           "url": "https://www.lapresse.tn/?p=4340105"
         }
+      ],
+      "essentiel": [
+        "Instagram, WhatsApp et Facebook sont perturbés dans le monde entier depuis la nuit de dimanche à lundi.",
+        "En Suisse, « WhatsApp Störung » fait partie des recherches Google les plus en hausse.",
+        "Le problème vient des serveurs de Meta : inutile de réinstaller l'application."
       ]
     },
     {
@@ -344,6 +382,11 @@
           "name": "Google Trends Suisse",
           "url": "https://trends.google.com/trending?geo=CH"
         }
+      ],
+      "essentiel": [
+        "La Suisse a battu la Finlande 4-3 après prolongation, dimanche à Zurich.",
+        "La Nati termine l'étape suisse de l'Euro Hockey Tour avec deux victoires et une défaite.",
+        "Un bilan encourageant après trois défaites lors du premier tournoi, à Helsinki."
       ]
     }
   ],

@@ -15,6 +15,10 @@ import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://lactudujour.ch"
+EDITEUR = {"nom": "Artamedia", "adresse": "1942 Levron", "pays": "Suisse", "email": "info@lactudujour.ch"}
+# Identifiant AdSense (ex. "ca-pub-1234567890123456"). Laisser vide tant que le compte n'est pas validé :
+# aucun code publicitaire n'est alors inséré dans les pages.
+ADSENSE_CLIENT = ""
 e = lambda s: html.escape(str(s), quote=True)  # échappe tout texte injecté dans le HTML
 
 
@@ -73,7 +77,23 @@ def credit(a):
     return '<p class="credit">Illustration : L\'actu du jour</p>'
 
 
+def ad_slot():
+    """Emplacement publicitaire : vide tant que ADSENSE_CLIENT n'est pas renseigné."""
+    if not ADSENSE_CLIENT:
+        return ""
+    return (f'<div class="ad"><span>Publicité</span><ins class="adsbygoogle" style="display:block" data-ad-client="{e(ADSENSE_CLIENT)}" '
+            'data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>')
+
+
 # ---------- Gabarit commun ----------
+def adsense_head():
+    """Script AdSense (et sa plateforme de consentement) seulement si le compte est configuré."""
+    if not ADSENSE_CLIENT:
+        return ""
+    return f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>\n'
+
+
 def page(title, desc, body, prefix, canonical, date_label=""):
     """Page HTML complète avec en-tête, navigation et pied de page."""
     return f'''<!DOCTYPE html>
@@ -88,7 +108,7 @@ def page(title, desc, body, prefix, canonical, date_label=""):
 <meta property="og:type" content="website">
 <link rel="canonical" href="{e(canonical)}">
 <link rel="stylesheet" href="{prefix}assets/style.css">
-</head>
+{adsense_head()}</head>
 <body>
 <header>
  <div class="wrap">
@@ -107,6 +127,7 @@ def page(title, desc, body, prefix, canonical, date_label=""):
   <p><strong>L'actu du jour</strong> — revue de l'actualité suisse et internationale, choisie chaque matin parmi les sujets les plus recherchés sur Google en Suisse.</p>
   <p>Articles rédigés avec l'aide d'une intelligence artificielle à partir de plusieurs sources, citées en bas de chaque article. Les bilans et chiffres peuvent évoluer après publication.</p>
   <p>Photos : Unsplash, sous licence Unsplash. Illustrations : L'actu du jour.</p>
+  <p class="links"><a href="{prefix}a-propos.html">À propos</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}impressum.html">Impressum</a> · <a href="{prefix}protection-des-donnees.html">Protection des données</a> · <a href="{prefix}archives.html">Archives</a></p>
  </div>
 </footer>
 </body>
@@ -126,7 +147,7 @@ def edition_body(d, prefix):
 <a class="card" href="{prefix}{art_url(d["date"], une["slug"])}">
  <div>{media(une, big=True)}</div>
  <div><div class="kicker">À la une · {e(une["rubrique"])}</div><h1>{e(une["title"])}</h1><p>{e(une["chapo"])}</p><span class="more">Lire l'article</span></div>
-</a></div></section>''']
+</a></div></section>''', ad_slot()]
     for i, sec in enumerate(d["sections"]):
         items = [a for a in d["articles"] if a["section"] == sec["id"] and a["slug"] != d["une"]]
         if not items:
@@ -135,6 +156,8 @@ def edition_body(d, prefix):
             f'<a href="{prefix}{art_url(d["date"], a["slug"])}">{media(a)}<div class="t">{e(a["rubrique"])}</div><h3>{e(a["title"])}</h3><p>{e(a["chapo"])}</p></a>'
             for a in items)
         alt = " alt" if i % 2 == 0 else ""
+        if i == 2:
+            out.append(ad_slot())
         out.append(f'<section id="{e(sec["id"])}" class="band{alt}"><div class="wrap"><h2>{e(sec["title"])}<i>.</i></h2><div class="grid">{cards}</div></div></section>')
     if d.get("trends"):
         bars = "".join(
@@ -148,11 +171,19 @@ def edition_body(d, prefix):
 def article_body(d, a, prefix):
     """Corps d'une page article : titre, chapô, image, texte, sources, autres articles."""
     paras = []
-    for p in a["body"]:
+    for n, p in enumerate(a["body"]):
+        if n == 3:
+            paras.append(ad_slot())
         if p.startswith("## "):
             paras.append(f"<h2>{e(p[3:])}</h2>")
         else:
             paras.append(f"<p>{e(p)}</p>")
+    essentiel = ""
+    if a.get("essentiel"):
+        essentiel = '<aside class="box"><h2>L\'essentiel en 3 points</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in a["essentiel"]) + "</ul></aside>"
+    suisse = ""
+    if a.get("suisse"):
+        suisse = f'<aside class="box ch"><h2>Et pour la Suisse ?</h2><p>{e(a["suisse"])}</p></aside>'
     srcs = "".join(f'<li><a href="{e(s["url"])}">{e(s["name"])}</a></li>' for s in a.get("sources", []))
     others = [o for o in d["articles"] if o["slug"] != a["slug"]][:3]
     more = "".join(
@@ -164,11 +195,50 @@ def article_body(d, a, prefix):
  <p class="chapo">{e(a["chapo"])}</p>
  <p class="meta">{e(d["date_label"])} · mis à jour à {e(d["updated"])}</p>
  <figure>{media(a, big=True)}{credit(a)}</figure>
+ {essentiel}
  <div class="body">{"".join(paras)}</div>
+ {suisse}
  <div class="sources"><strong>Sources</strong><ul>{srcs}</ul></div>
  <a class="back" href="{prefix}index.html">← Retour à l'actu du jour</a>
 </article>
 <section class="band alt"><div class="wrap"><h2>À lire aussi<i>.</i></h2><div class="grid">{more}</div></div></section>'''
+
+
+def static_pages():
+    """Contenu des pages fixes. Les coordonnées viennent de EDITEUR."""
+    ed = EDITEUR
+    mail = f'<a href="mailto:{e(ed["email"])}">{e(ed["email"])}</a>'
+    return {
+        "impressum": ("Impressum", "Éditeur et contact du site L'actu du jour.", f"""
+<p><strong>Éditeur et responsable du contenu</strong><br>{e(ed["nom"])}<br>{e(ed["adresse"])}<br>{e(ed["pays"])}</p>
+<p><strong>Contact</strong><br>{mail}</p>
+<p><strong>Rédaction</strong><br>Les articles sont rédigés avec l'aide d'une intelligence artificielle, à partir de sources publiques citées en bas de chaque article, sous la responsabilité de l'éditeur.</p>
+<p><strong>Corrections et droit de réponse</strong><br>Si un article contient une erreur ou vous concerne, écrivez-nous à {mail}. Nous corrigeons dans les meilleurs délais.</p>
+<p><strong>Photos</strong><br>Les photos proviennent d'Unsplash et sont utilisées selon la licence Unsplash ; elles illustrent le sujet et ne montrent pas l'événement décrit. Les illustrations sont créées par L'actu du jour.</p>
+<p><strong>Liens externes</strong><br>Nous ne sommes pas responsables du contenu des sites vers lesquels nous renvoyons.</p>"""),
+        "protection-des-donnees": ("Protection des données", "Comment L'actu du jour traite vos données.", f"""
+<p>Le responsable du traitement est {e(ed["nom"])}, {e(ed["adresse"])}, {e(ed["pays"])} ({mail}). Nous respectons la loi fédérale sur la protection des données (nLPD) et, pour les visiteurs de l'Union européenne, le RGPD.</p>
+<h2>Données collectées</h2>
+<p>Le site ne propose ni compte, ni formulaire, ni commentaire. Lors de votre visite, notre hébergeur enregistre des données techniques (adresse IP, date et heure, page consultée, navigateur) dans ses journaux, afin d'assurer le fonctionnement et la sécurité du site.</p>
+<h2>Contenus de tiers</h2>
+<p>La police de caractères est hébergée sur notre site. Les photos sont chargées depuis les serveurs d'Unsplash (images.unsplash.com), qui reçoivent à cette occasion votre adresse IP.</p>
+<h2>Publicité et cookies</h2>
+<p>Le site est financé par la publicité. Lorsque des annonces sont affichées, elles sont fournies par Google AdSense (Google Ireland Limited), qui peut utiliser des cookies pour diffuser et mesurer les annonces et, avec votre accord, les personnaliser. Un bandeau vous permet d'accepter ou de refuser ces cookies et de modifier votre choix à tout moment. Ces données peuvent être traitées hors de Suisse, notamment aux États-Unis. Plus d'informations : <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+<h2>Vos droits</h2>
+<p>Vous pouvez demander l'accès à vos données, leur rectification ou leur effacement, et vous opposer à leur traitement, en écrivant à {mail}.</p>"""),
+        "a-propos": ("À propos", "Ce qu'est L'actu du jour et comment le site est fait.", f"""
+<p><strong>L'actu du jour</strong> est un site d'information gratuit qui résume chaque matin l'actualité suisse et internationale.</p>
+<h2>Comment nous choisissons les sujets</h2>
+<p>Chaque matin, nous partons des recherches qui progressent le plus sur Google en Suisse, puis nous retenons les sujets d'actualité les plus importants du jour.</p>
+<h2>Comment les articles sont rédigés</h2>
+<p>Les articles sont rédigés avec l'aide d'une intelligence artificielle, à partir de plusieurs sources publiques vérifiées et toujours citées en bas de page. Chaque article est accompagné de « L'essentiel en 3 points » et, quand c'est pertinent, d'un éclairage « Et pour la Suisse ? ».</p>
+<h2>Qui sommes-nous</h2>
+<p>L'actu du jour est édité par {e(ed["nom"])}, à {e(ed["adresse"].split(" ", 1)[-1])} en Valais. Une erreur, une remarque ? {mail}.</p>"""),
+        "contact": ("Contact", "Contacter la rédaction de L'actu du jour.", f"""
+<p>Une erreur dans un article, une question, une demande de correction ou une proposition de partenariat ?</p>
+<p>Écrivez-nous à {mail}</p>
+<p>{e(ed["nom"])}<br>{e(ed["adresse"])}<br>{e(ed["pays"])}</p>"""),
+    }
 
 
 def write(rel, content):
@@ -208,6 +278,17 @@ def main():
     write("archives.html", page("Archives — L'actu du jour", "Toutes les éditions de L'actu du jour.",
                                 f'<section class="article"><h1>Archives</h1><ul class="arch">{items}</ul></section>', "",
                                 f"{SITE}/archives.html"))
+    # pages fixes (à propos, contact, impressum, protection des données)
+    for slug, (title, desc, html_body) in static_pages().items():
+        write(f"{slug}.html", page(f"{title} — L'actu du jour", desc, f'<section class="article static"><h1>{e(title)}</h1>{html_body}</section>', "", f"{SITE}/{slug}.html"))
+    # sitemap.xml et robots.txt pour Google
+    urls = [f"{SITE}/", f"{SITE}/archives.html"] + [f"{SITE}/{x}.html" for x in static_pages()]
+    for d in editions:
+        urls.append(f'{SITE}/editions/{d["date"]}.html')
+        urls += [f'{SITE}/{art_url(d["date"], a["slug"])}' for a in d["articles"]]
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "".join(f"  <url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     print(f"{len(editions)} édition(s), {sum(len(d['articles']) for d in editions)} article(s) générés.")
 
 

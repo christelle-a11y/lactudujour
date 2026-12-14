@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lactudujour.ch/sitemap.xml
